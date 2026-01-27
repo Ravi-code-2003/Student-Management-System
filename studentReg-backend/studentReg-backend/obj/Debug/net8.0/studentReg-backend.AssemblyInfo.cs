@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("studentReg-backend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9a70fc848ccb2bfe7d2f20686442a649ec3e46fb")]
 [assembly: System.Reflection.AssemblyProductAttribute("studentReg-backend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("studentReg-backend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

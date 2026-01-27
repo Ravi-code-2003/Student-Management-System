@@ -3,24 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\athur\\OneDrive\\Desktop\\Agrithmics beginner\\First_Assignment\\studentReg-backend\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|c:\\users\\athur\\onedrive\\desktop\\agrithmics beginner\\first_assignment\\studentreg-backend\\studentreg-backend\\repo\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|solutionrelative:studentreg-backend\\repo\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|c:\\users\\athur\\onedrive\\desktop\\agrithmics beginner\\first_assignment\\studentreg-backend\\studentreg-backend\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|solutionrelative:studentreg-backend\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|c:\\users\\athur\\onedrive\\desktop\\agrithmics beginner\\first_assignment\\studentreg-backend\\studentreg-backend\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|solutionrelative:studentreg-backend\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|c:\\users\\athur\\onedrive\\desktop\\agrithmics beginner\\first_assignment\\studentreg-backend\\studentreg-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|solutionrelative:studentreg-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|c:\\users\\athur\\onedrive\\desktop\\agrithmics beginner\\first_assignment\\studentreg-backend\\studentreg-backend\\repo\\istudentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|solutionrelative:studentreg-backend\\repo\\istudentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|c:\\users\\athur\\onedrive\\desktop\\agrithmics beginner\\first_assignment\\studentreg-backend\\studentreg-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|solutionrelative:studentreg-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|c:\\users\\athur\\onedrive\\desktop\\agrithmics beginner\\first_assignment\\studentreg-backend\\studentreg-backend\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|solutionrelative:studentreg-backend\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|c:\\users\\athur\\onedrive\\desktop\\agrithmics beginner\\first_assignment\\studentreg-backend\\studentreg-backend\\repo\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|solutionrelative:studentreg-backend\\repo\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|c:\\users\\athur\\onedrive\\desktop\\agrithmics beginner\\first_assignment\\studentreg-backend\\studentreg-backend\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|solutionrelative:studentreg-backend\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C70715D7-FFBA-42CC-AD6F-34F8901B3682}|studentReg-backend\\studentReg-backend.csproj|c:\\users\\athur\\onedrive\\desktop\\agrithmics beginner\\first_assignment\\studentreg-backend\\studentreg-backend\\model\\data\\dapperdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -34,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,33 +46,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "StudentRepo.cs",
               "DocumentMoniker": "C:\\Users\\athur\\OneDrive\\Desktop\\Agrithmics beginner\\First_Assignment\\studentReg-backend\\studentReg-backend\\Repo\\StudentRepo.cs",
               "RelativeDocumentMoniker": "studentReg-backend\\Repo\\StudentRepo.cs",
-              "ToolTip": "C:\\Users\\athur\\OneDrive\\Desktop\\Agrithmics beginner\\First_Assignment\\studentReg-backend\\studentReg-backend\\Repo\\StudentRepo.cs*",
-              "RelativeToolTip": "studentReg-backend\\Repo\\StudentRepo.cs*",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAqwF4AAABOAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\athur\\OneDrive\\Desktop\\Agrithmics beginner\\First_Assignment\\studentReg-backend\\studentReg-backend\\Repo\\StudentRepo.cs",
+              "RelativeToolTip": "studentReg-backend\\Repo\\StudentRepo.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAwF4AAABOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-21T10:15:25.733Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-21T10:15:25.733Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "StudentController.cs",
               "DocumentMoniker": "C:\\Users\\athur\\OneDrive\\Desktop\\Agrithmics beginner\\First_Assignment\\studentReg-backend\\studentReg-backend\\Controllers\\StudentController.cs",
               "RelativeDocumentMoniker": "studentReg-backend\\Controllers\\StudentController.cs",
               "ToolTip": "C:\\Users\\athur\\OneDrive\\Desktop\\Agrithmics beginner\\First_Assignment\\studentReg-backend\\studentReg-backend\\Controllers\\StudentController.cs",
               "RelativeToolTip": "studentReg-backend\\Controllers\\StudentController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAEMAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-21T09:32:34.831Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-21T09:32:34.831Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\athur\\OneDrive\\Desktop\\Agrithmics beginner\\First_Assignment\\studentReg-backend\\studentReg-backend\\Program.cs",
               "RelativeDocumentMoniker": "studentReg-backend\\Program.cs",
@@ -85,7 +83,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Student.cs",
               "DocumentMoniker": "C:\\Users\\athur\\OneDrive\\Desktop\\Agrithmics beginner\\First_Assignment\\studentReg-backend\\studentReg-backend\\Model\\Student.cs",
               "RelativeDocumentMoniker": "studentReg-backend\\Model\\Student.cs",
@@ -93,12 +91,11 @@
               "RelativeToolTip": "studentReg-backend\\Model\\Student.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-21T09:35:31.878Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-21T09:35:31.878Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "IStudentRepo.cs",
               "DocumentMoniker": "C:\\Users\\athur\\OneDrive\\Desktop\\Agrithmics beginner\\First_Assignment\\studentReg-backend\\studentReg-backend\\Repo\\IStudentRepo.cs",
               "RelativeDocumentMoniker": "studentReg-backend\\Repo\\IStudentRepo.cs",
@@ -106,8 +103,7 @@
               "RelativeToolTip": "studentReg-backend\\Repo\\IStudentRepo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-21T10:22:28.948Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-21T10:22:28.948Z"
             },
             {
               "$type": "Document",
@@ -119,8 +115,7 @@
               "RelativeToolTip": "studentReg-backend\\Model\\Data\\DapperDBContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-21T09:57:54.253Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-21T09:57:54.253Z"
             }
           ]
         },

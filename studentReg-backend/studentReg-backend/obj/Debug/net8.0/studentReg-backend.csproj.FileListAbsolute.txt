@@ -78,3 +78,4 @@ C:\Users\athur\OneDrive\Desktop\Agrithmics beginner\First_Assignment\studentReg-
 C:\Users\athur\OneDrive\Desktop\Agrithmics beginner\First_Assignment\studentReg-backend\studentReg-backend\bin\Debug\net8.0\studentReg-backend.pdb
 C:\Users\athur\OneDrive\Desktop\Agrithmics beginner\First_Assignment\studentReg-backend\studentReg-backend\obj\Debug\net8.0\ref\studentReg-backend.dll
 C:\Users\athur\OneDrive\Desktop\Agrithmics beginner\First_Assignment\studentReg-backend\studentReg-backend\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\athur\OneDrive\Desktop\Agrithmics beginner\First_Assignment\studentReg-backend\studentReg-backend\obj\Debug\net8.0\studentReg-backend.sourcelink.json

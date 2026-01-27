@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "JnIsJ8guKow=",
+  "dgSpecHash": "XaHt3dWW93U=",
   "success": true,
-  "projectFilePath": "C:\\Users\\athur\\OneDrive\\Desktop\\Agrithmics beginner\\Student_Management_Sys\\studentReg-backend\\studentReg-backend\\studentReg-backend.csproj",
+  "projectFilePath": "C:\\Users\\athur\\OneDrive\\Desktop\\Agrithmics beginner\\First_Assignment\\studentReg-backend\\studentReg-backend\\studentReg-backend.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\athur\\.nuget\\packages\\azure.core\\1.50.0\\azure.core.1.50.0.nupkg.sha512",
     "C:\\Users\\athur\\.nuget\\packages\\azure.identity\\1.17.1\\azure.identity.1.17.1.nupkg.sha512",
